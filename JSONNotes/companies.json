@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Big Corporation",
+        "numberOfEmployees": 1500,
+        "ceo": "Mary",
+        "rating": 3.7
+    },
+    {
+        "name": "Small Startup",
+        "numberOfEmployees": 230,
+        "ceo": null,
+        "rating": 3.2
+    }
+]
+
+console.log(companies)
+console.log(JSON.parse(companies)) // take the string and convert it in JS Object
+(companies)[0].name // Big Corporation
+
